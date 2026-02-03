@@ -109,7 +109,7 @@ function AppointmentForm({ doctor, onClose, onBooked }) {
               width: "100%",
               padding: "10px",
               marginTop: "10px",
-              backgroundColor: "#10b981",
+              backgroundColor: "#108d7e",
               color: "white",
               border: "none",
               borderRadius: "6px",

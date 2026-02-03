@@ -28,11 +28,11 @@ function Navbar({ onNewAppointment }) {
         <div style={{ position: "relative", flex: 1 }}>
           <input
             type="text"
-            placeholder="Search doctors..."
+            placeholder="Search..."
             style={{
               width: "100%",
               padding: "10px 36px 10px 12px", // space for icon
-              fontSize: "15px",
+              fontSize: "12px",
               borderRadius: "10px",
               border: "1px solid #ccc",
             }}
@@ -56,11 +56,11 @@ function Navbar({ onNewAppointment }) {
         {/* New Appointment button */}
         <button
           style={{
-            backgroundColor: "#10b981",
+            backgroundColor: "#14b8a6",
             color: "white",
             border: "none",
             padding: "10px 16px",
-            fontSize: "15px",
+            fontSize: "12px",
             borderRadius: "6px",
             cursor: "pointer",
           }}
